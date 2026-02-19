@@ -2,7 +2,7 @@
 
 Per-game AMD SAM (Smart Access Memory / Resizable BAR) control utility for Windows.
 
-AMD does not provide per-game SAM control — it's a global toggle only. Some games (e.g. Monster Hunter Wilds) crash when SAM is enabled on certain Radeon GPUs. This tool automatically disables or enables SAM before launching a game and restores it after the game exits.
+AMD does not provide per-game SAM control — it's a global toggle only. Some games crash when SAM is enabled on certain Radeon GPUs. This tool automatically disables or enables SAM before launching a game and restores it after the game exits.
 
 ## How It Works
 
@@ -64,9 +64,9 @@ Game profiles are stored in `config.json` (auto-created next to the executable).
 {
   "games": [
     {
-      "name": "Monster Hunter Wilds",
-      "exe_name": "MonsterHunterWilds.exe",
-      "exe_path": "C:\\path\\to\\MonsterHunterWilds.exe",
+      "name": "MyGame",
+      "exe_name": "MyGame.exe",
+      "exe_path": "C:\\path\\to\\MyGame.exe",
       "sam_mode": "off"
     }
   ]

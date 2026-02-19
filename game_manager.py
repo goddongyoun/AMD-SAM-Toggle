@@ -21,14 +21,7 @@ def _get_config_path() -> str:
 
 # sam_mode values: "on" = enable SAM, "off" = disable SAM, "default" = keep current state
 DEFAULT_CONFIG = {
-    "games": [
-        {
-            "name": "Monster Hunter Wilds",
-            "exe_name": "MonsterHunterWilds.exe",
-            "exe_path": "",
-            "sam_mode": "off",
-        }
-    ]
+    "games": []
 }
 
 SAM_MODE_LABELS = {
